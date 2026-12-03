@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.1
+
+### Changes
+- Support Patch 12.1.7: the TOC also lists interface 120107.
+
 ## 1.5.0
 
 ### New Features
